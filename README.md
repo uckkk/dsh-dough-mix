@@ -1,0 +1,11 @@
+# dsh-dough-mix · 和面比例
+
+## 工具
+
+- `dough_mix`：和面比例：按参数返回面食制作方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-dough-mix
+```
